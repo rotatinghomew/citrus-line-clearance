@@ -1,0 +1,41 @@
+[
+  {
+    "id": "CS1",
+    "devices": [
+      "LN-1",
+      "FEED-A",
+      "LN-2",
+      "PORT-X"
+    ],
+    "finished": "2026-12-03T07:32:00+08:00",
+    "cleared_kinds": [
+      "plain",
+      "special",
+      "dairy"
+    ],
+    "operator": "HS-1",
+    "reviewer": "RV-2"
+  },
+  {
+    "id": "CS2",
+    "devices": [
+      "FEED-B"
+    ],
+    "finished": "2026-12-03T07:51:00+08:00",
+    "cleared_kinds": [
+      "special"
+    ],
+    "operator": "HS-2",
+    "reviewer": "RV-3"
+  },
+  {
+    "id": "BREAK-A",
+    "devices": [
+      "FEED-A"
+    ],
+    "open_from": "2026-12-03T08:11:00+08:00",
+    "open_until": "2026-12-03T08:27:00+08:00",
+    "reported": "2026-12-03T08:44:00+08:00",
+    "action": "coverage_interrupted"
+  }
+]

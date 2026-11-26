@@ -1,0 +1,48 @@
+{
+  "equipment": [
+    "LN-1",
+    "LN-2",
+    "FEED-A",
+    "FEED-B",
+    "PORT-X"
+  ],
+  "paths": {
+    "A": [
+      "LN-1",
+      "FEED-A"
+    ],
+    "B": [
+      "LN-2",
+      "FEED-A",
+      "PORT-X"
+    ],
+    "C": [
+      "LN-1",
+      "FEED-B"
+    ]
+  },
+  "orders": [
+    {
+      "id": "WO9",
+      "client": "FX",
+      "kind": "plain",
+      "path": "A",
+      "at": "2026-12-03T08:00:00+08:00"
+    },
+    {
+      "id": "WO10",
+      "client": "FY",
+      "kind": "special",
+      "path": "B",
+      "at": "2026-12-03T08:02:00+08:00"
+    },
+    {
+      "id": "WO9",
+      "revision": 2,
+      "client": "FX",
+      "kind": "plain",
+      "path": "C",
+      "at": "2026-12-03T09:00:00+08:00"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "FX": {
+    "forbidden_previous": [
+      "special"
+    ],
+    "reuse_age_minutes": 100,
+    "independent_review": true
+  },
+  "FY": {
+    "forbidden_previous": [
+      "dairy"
+    ],
+    "reuse_age_minutes": 130,
+    "independent_review": false
+  },
+  "mutually_exclusive": [
+    [
+      "plain",
+      "special"
+    ]
+  ],
+  "reviewers": [
+    "RV-2",
+    "RV-3"
+  ]
+}

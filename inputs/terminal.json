@@ -1,0 +1,32 @@
+[
+  {
+    "id": "E01",
+    "terminal": "TERM-1",
+    "order": "WO9",
+    "action": "started",
+    "at": "2026-12-03T08:04:00+08:00",
+    "reported": "2026-12-03T08:32:00+08:00"
+  },
+  {
+    "id": "E02",
+    "terminal": "TERM-1",
+    "order": "WO9",
+    "action": "paused",
+    "at": "2026-12-03T08:16:00+08:00",
+    "reported": "2026-12-03T08:18:00+08:00",
+    "packages": [
+      {
+        "id": "P08",
+        "path": "A",
+        "exposed_at": "2026-12-03T08:08:00+08:00",
+        "count": 10
+      },
+      {
+        "id": "P11",
+        "path": "A",
+        "exposed_at": "2026-12-03T08:12:00+08:00",
+        "count": 14
+      }
+    ]
+  }
+]
